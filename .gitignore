@@ -1,0 +1,36 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Python
+backend/.venv/
+backend/.venv-nuevo/
+backend/.venv313/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/.pytest_cache/
+backend/taller.db
+backend/tests/*.db
+backend/uploads/
+uploads/
+
+# Local planning notes, not application source
+frontend/src/*.txt
+frontend/src/Fronted/
+*.py[cod]
+
+# Node / frontend build
+frontend/node_modules/
+frontend/dist/
+
+# Local database runtime files
+mysql-data/
+*.pid
+*.err
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
